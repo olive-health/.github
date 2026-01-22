@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Discussões da Comunidade
+    url: https://github.com/orgs/olive-health/discussions
+    about: Por favor, use as discussões para perguntas e suporte geral
+  - name: 📚 Documentação
+    url: https://github.com/olive-health
+    about: Visite nossa documentação oficial
+  - name: 🔒 Relatar Vulnerabilidade de Segurança
+    url: https://github.com/olive-health/.github/security/policy
+    about: Por favor, reporte vulnerabilidades de segurança de forma privada
