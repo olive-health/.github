@@ -1,0 +1,12 @@
+# Este arquivo define quem são os donos do código no repositório.
+# Isso garante que as pessoas certas sejam notificadas para revisão de PRs.
+
+# Sintaxe:
+# <padrao_de_arquivo> <@usuario_ou_time>
+
+# Padrão global: todo o código pertence a esse time/usuário
+# * @Oliv-e-Health/dev-team
+
+# Donos específicos por extensão de arquivo ou pasta
+# *.js    @Oliv-e-Health/frontend
+# /docs/  @Oliv-e-Health/tech-writers
