@@ -1,0 +1,6 @@
+{
+  "name": "CodeQL Security Analysis",
+  "description": "Template para análise de segurança com CodeQL",
+  "iconName": "shield",
+  "categories": ["Security", "CI"]
+}
