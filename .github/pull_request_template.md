@@ -1,5 +1,8 @@
 ## Descricao
+<!-- Descreva brevemente o que esta PR faz e qual problema ela resolve -->
+
 ## Tipo da Mudanca
+<!-- Marque a opção que melhor descreve a mudança, Escolha apenas uma opção -->
 - [ ] Feature (nova funcionalidade)
 - [ ] Bugfix (correção de erro)
 - [ ] Refactor (melhoria de código sem alteração funcional)
@@ -21,3 +24,4 @@
 - [ ] Documentação atualizada (README, comentários, etc)
 
 ## Evidencias
+<!-- Se aplicável, adicione prints ou links para evidências de que a mudança funciona -->
