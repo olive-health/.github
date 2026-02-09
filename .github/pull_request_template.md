@@ -11,7 +11,7 @@
 ## LinkDoJira
 - https://oliv-e.atlassian.net/browse/
 
-## Dependencias
+## Dependencias (opcional)
 <!-- Link para PR(s) que este PR depende para ser mergeado -->
 - Depende de: #
 <!-- Opcional: PR(s) que dependem deste PR -->
